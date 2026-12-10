@@ -34,7 +34,7 @@ export default function HomePage() {
           }}
           imageSrc="https://img.b2bpic.net/free-photo/3d-rendering-wooden-house_23-2151264427.jpg"
           imageAlt="3d rendering of wooden house"
-          videoSrc="video://luxury tropical villa exposed wood beams"
+          videoSrc="https://videos.pexels.com/video-files/15847594/15847594-hd_1280_720_30fps.mp4"
           introDelay={2.1}
         />
       </div>
