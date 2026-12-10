@@ -32,8 +32,8 @@ export default function HomePage() {
             text: "WhatsApp Us",
             href: "https://wa.me/50689584040"
           }}
-          imageSrc="photo://luxury tropical villa showing exposed wood beams no people"
-          imageAlt="Luxury tropical villa showing exposed wood beams"
+          imageSrc="https://img.b2bpic.net/free-photo/3d-rendering-wooden-house_23-2151264427.jpg"
+          imageAlt="3d rendering of wooden house"
           introDelay={2.1}
         />
       </div>
