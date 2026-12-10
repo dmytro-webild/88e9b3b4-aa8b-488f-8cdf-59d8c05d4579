@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
+import GlassSurface from "@/components/library/osmo/effects/GlassSurface";
 
 type NavItem = { name: string; href: string };
 type Button = { text: string; href: string };
@@ -34,7 +35,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
         transition={{ duration: 1, ease: EXPO_OUT, delay: 0.2 }}
         className="fixed inset-x-0 top-[1.5625rem] z-50 flex justify-center px-[var(--gutter)] lg:top-[2.875rem]"
       >
-        <div className="flex w-full max-w-[58.75rem] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] rounded-[var(--radius)] bg-deep/30 p-[0.5rem] pl-[1rem] text-deep-foreground backdrop-blur-[30px] lg:p-[1.125rem]">
+        <GlassSurface blur="1rem" className="w-full max-w-[58.75rem] rounded-[var(--radius)] p-[0.5rem] pl-[1rem] text-white lg:p-[1.125rem]">
           <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.5rem]">
             {logoSrc ? (
               <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.6rem] w-auto max-w-[9rem] object-contain" />
@@ -77,7 +78,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
               <div aria-hidden="true" className={`h-px w-[1.1rem] bg-current transition-transform duration-300 ${open ? "-translate-y-[calc(0.15rem+0.5px)] -rotate-45" : ""}`} />
             </button>
           </div>
-        </div>
+        </GlassSurface>
       </motion.nav>
 
       <AnimatePresence>
@@ -103,7 +104,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
             animate={reduce ? { opacity: 1 } : { x: "0%" }}
             exit={reduce ? { opacity: 0 } : { x: "100%" }}
             transition={{ duration: 0.8, ease: EXPO_OUT }}
-            className="fixed inset-y-0 right-0 z-[70] flex w-[min(100%,26rem)] flex-col bg-deep/30 p-[var(--gutter)] pt-[1.5625rem] text-deep-foreground backdrop-blur-[30px] min-[94.5rem]:hidden"
+            className="fixed inset-y-0 right-0 z-[70] flex w-[min(100%,26rem)] flex-col bg-deep/30 p-[var(--gutter)] pt-[1.5625rem] text-white backdrop-blur-[30px] min-[94.5rem]:hidden"
           >
             <div className="flex justify-end">
               <button type="button" onClick={() => setOpen(false)} aria-label={closeText} className={`flex size-[3rem] items-center justify-center rounded-[var(--radius)] bg-deep/30 ${primaryButton ? "sm:size-[2.625rem]" : ""}`}>
