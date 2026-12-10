@@ -18,6 +18,7 @@ export default function HomePage() {
         <HeroSequenceTyped
           label="GUANACASTE COSTA RICA"
           title="Termite Control for Luxury Homes"
+          subtitle="Pest control in Nosara, Tamarindo and the Guanacaste coast. Advanced Termatrac scanning finds hidden termites before they damage your investment."
           lines={[
             "Advanced radar detection.",
             "Zero structural drilling.",
@@ -31,8 +32,8 @@ export default function HomePage() {
             text: "WhatsApp Us",
             href: "https://wa.me/50689584040"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/pretty-european-positive-smiling-woman-summer-flying-dress-natural-day-light-villa-terrace-enjoying-beautiful-vacation-outdoor-sofa-with-pillows-tropical_343596-1135.jpg"
-          imageAlt="luxury tropical villa architecture"
+          imageSrc="https://img.b2bpic.net/free-photo/3d-rendering-wooden-house_23-2151264427.jpg"
+          imageAlt="3d rendering of wooden house"
           introDelay={2.1}
         />
       </div>
@@ -71,8 +72,8 @@ export default function HomePage() {
               label: "Radar",
               title: "Radar Detection",
               description: "Sends patented radar signals through building materials to locate termite movement without drilling walls.",
-              imageSrc: "https://img.b2bpic.net/free-photo/pool-hammocks_1203-141.jpg",
-              imageAlt: "swimming pool with hammocks",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-forest-warden-wearing-binoculars_23-2149557294.jpg",
+              imageAlt: "Side view forest warden wearing binoculars",
               cta: {
                 text: "Book Inspection",
                 href: "#contact"
@@ -82,8 +83,8 @@ export default function HomePage() {
               label: "Moisture",
               title: "Moisture Sensing",
               description: "Maps hidden moisture pockets inside structural timbers that draw subsurface termites to your property.",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-man-working-with-paint_23-2149714283.jpg",
-              imageAlt: "Side view man working with paint",
+              imageSrc: "https://img.b2bpic.net/free-photo/people-colorful-thermal-scan-with-celsius-degree-temperature_23-2149170122.jpg",
+              imageAlt: "People in colorful thermal scan with celsius degree temperature",
               cta: {
                 text: "Book Inspection",
                 href: "#contact"
@@ -93,8 +94,8 @@ export default function HomePage() {
               label: "Thermal",
               title: "Thermal Sensing",
               description: "Pinpoints subtle temperature differences produced by active termite nests deep inside luxury walls.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-wearing-white-clothes_23-2148910211.jpg",
-              imageAlt: "Young woman wearing white clothes",
+              imageSrc: "https://img.b2bpic.net/free-photo/luxury-resort-with-infinity-pool-mountain-view_23-2152008214.jpg",
+              imageAlt: "Luxury resort with infinity pool and mountain view",
               cta: {
                 text: "Book Inspection",
                 href: "#contact"
@@ -115,8 +116,8 @@ export default function HomePage() {
               tag: "Private Villa",
               meta: "Nosara Coast",
               description: "Non-invasive Termatrac radar scan and targeted baiting system safeguarding a 6,000 sq ft teak villa without drilling exterior decks.",
-              imageSrc: "https://img.b2bpic.net/free-photo/two-empty-chairs-wooden-pier-sunset-close-up_169016-15671.jpg",
-              imageAlt: "Two empty chairs on a wooden pier at sunset. Close up",
+              imageSrc: "https://img.b2bpic.net/free-photo/zero-wast-concept-asian-woman-holding-eco-friendly-mesh-shopper-with-fresh-fruits_273443-596.jpg",
+              imageAlt: "Zero wast concept. Asian woman holding eco friendly mesh shopper with fresh fruits.",
               href: "#contact"
             },
             {
@@ -124,8 +125,8 @@ export default function HomePage() {
               tag: "Hospitality",
               meta: "Tamarindo",
               description: "Comprehensive subterranean termite perimeter barrier and quarterly pest monitoring for a 24-suite eco-resort.",
-              imageSrc: "https://img.b2bpic.net/free-photo/technician-data-center-using-tablet-conducting-security-audits_482257-117850.jpg",
-              imageAlt: "Technician in data center using tablet conducting security audits",
+              imageSrc: "https://img.b2bpic.net/free-photo/women-farmers-are-researching-soil_1150-8170.jpg",
+              imageAlt: "Women farmers are researching the soil.",
               href: "#contact"
             },
             {
@@ -133,8 +134,8 @@ export default function HomePage() {
               tag: "Construction",
               meta: "Playa Grande",
               description: "Preventative soil termiticide barrier and structural timber treatment for a new high-end residential development with written warranty.",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-measuring-tools-still-life_23-2150440969.jpg",
-              imageAlt: "High angle measuring  tools still life",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-front-door-with-beige-wall-plants_23-2149360586.jpg",
+              imageAlt: "Front view of front door with beige wall and plants",
               href: "#contact"
             },
             {
@@ -158,8 +159,8 @@ export default function HomePage() {
           role="Villa Owner"
           company="Nosara Luxury Villa"
           avatarSrc="https://img.b2bpic.net/free-photo/handsome-caucasian-man-wearing-summer-hat-flowers-shirt-smiling-happy-outdoors_839833-8950.jpg"
-          imageSrc="https://img.b2bpic.net/free-photo/outdoor-swimming-pool_1203-3543.jpg"
-          imageAlt="Outdoor swimming pool"
+          imageSrc="https://img.b2bpic.net/free-photo/front-view-young-female-white-special-suit-yellow-helmet-posing-with-delighted-expression-green-dsk-suit-uniform-science_140725-28764.jpg"
+          imageAlt="Front view young female in white special suit and yellow helmet posing with delighted expression on the green dsk suit u"
         />
       </div>
 
