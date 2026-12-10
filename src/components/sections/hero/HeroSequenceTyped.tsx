@@ -12,6 +12,7 @@ type Button = { text: string; href: string };
 type HeroSequenceTypedProps = {
   label?: string;
   title?: string;
+  subtitle?: string;
   lines: string[];
   imageSrc: string;
   imageAlt?: string;
@@ -81,6 +82,7 @@ const InWord = ({ word, index, total, progress, origin, reduce }: { word: string
 const HeroSequenceTyped = ({
   label,
   title,
+  subtitle,
   lines,
   imageSrc,
   imageAlt = "",
@@ -197,6 +199,18 @@ const HeroSequenceTyped = ({
                   </div>
                 ))}
               </h1>
+              {subtitle && (
+                <motion.div style={{ y: footY, opacity: footOpacity, pointerEvents: footPointer }} className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[min(100%,38rem)] text-center">
+                  <motion.p
+                    initial={reduce ? false : { opacity: 0, y: 14 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.9, ease: EXPO_OUT, delay: introDelay + 0.4 }}
+                    className="font-sans text-[length:var(--text-body-lg)] leading-[1.45] text-white/90 text-balance"
+                  >
+                    {subtitle}
+                  </motion.p>
+                </motion.div>
+              )}
               <div className="mt-[clamp(1.5rem,3vw,2.5rem)] w-full overflow-hidden sm:w-auto">
                 <motion.div style={{ y: footY, opacity: footOpacity, pointerEvents: footPointer }} className="flex justify-center">
                   {hasButtons ? (

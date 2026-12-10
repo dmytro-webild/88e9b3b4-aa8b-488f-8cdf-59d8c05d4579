@@ -18,6 +18,7 @@ export default function HomePage() {
         <HeroSequenceTyped
           label="GUANACASTE COSTA RICA"
           title="Termite Control for Luxury Homes"
+          subtitle="Pest control in Nosara, Tamarindo and the Guanacaste coast. Advanced Termatrac scanning finds hidden termites before they damage your investment."
           lines={[
             "Advanced radar detection.",
             "Zero structural drilling.",
@@ -31,8 +32,8 @@ export default function HomePage() {
             text: "WhatsApp Us",
             href: "https://wa.me/50689584040"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/pretty-european-positive-smiling-woman-summer-flying-dress-natural-day-light-villa-terrace-enjoying-beautiful-vacation-outdoor-sofa-with-pillows-tropical_343596-1135.jpg"
-          imageAlt="luxury tropical villa architecture"
+          imageSrc="photo://luxury tropical villa showing exposed wood beams no people"
+          imageAlt="Luxury tropical villa showing exposed wood beams"
           introDelay={2.1}
         />
       </div>
